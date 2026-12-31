@@ -11,6 +11,10 @@
  * @param WP_Block $block      Block instance.
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit; // Exit if accessed directly.
+}
+
 $country    = isset( $attributes['country'] ) ? strtoupper( sanitize_text_field( $attributes['country'] ) ) : 'JP';
 $map_height = isset( $attributes['mapHeight'] ) ? intval( $attributes['mapHeight'] ) : 500;
 
