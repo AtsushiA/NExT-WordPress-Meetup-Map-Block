@@ -103,6 +103,10 @@ next-meetup-map-block/
 
 ## 変更履歴
 
+### 0.1.3
+
+- CI: WordPress 最新版を API で取得してテストするよう変更
+
 ### 0.1.2
 
 - セキュリティ: `render.php` に直接アクセス防止（ABSPATH チェック）を追加
