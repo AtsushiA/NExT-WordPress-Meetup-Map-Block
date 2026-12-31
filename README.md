@@ -103,6 +103,10 @@ next-meetup-map-block/
 
 ## 変更履歴
 
+### 0.1.2
+
+- セキュリティ: `render.php` に直接アクセス防止（ABSPATH チェック）を追加
+
 ### 0.1.1
 
 - マップの埋め込み URL を `developer.wordpress.org/meetup-map/` から `wp-meetup-map.netlify.app` に変更
